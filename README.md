@@ -1,2 +1,2 @@
 # ITDATA
-Code for my website [itdata.se](https://itdata.se)
+Code for my website [episk.nu](https://episk.nu)
